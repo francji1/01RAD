@@ -34,6 +34,7 @@ Lectures: doc. Tomas Hobza. Exercises: Jiri Franc.
 | [Ex07](code/01RAD_Ex07.ipynb) | Residuals and graphical diagnostics | |
 | [Ex08](code/01RAD_Ex08.ipynb) | Outliers, influential observations, robust regression | [HW08](HW/01RAD_Ex08_HW.ipynb) Robust regression and least weighted squares (due 29 November) |
 | [Ex09](code/01RAD_Ex09.ipynb) | Transformations and weighted least squares | [HW09](HW/01RAD_Ex09_HW.ipynb) Bike sharing demand (team project, due 15 December) |
+| [Ex10](code/01RAD_Ex10.ipynb) | Correlated errors and the choice of a model | |
 
 ## How to run the notebooks
 
