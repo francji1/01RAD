@@ -36,6 +36,7 @@ Lectures: doc. Tomas Hobza. Exercises: Jiri Franc.
 | [Ex09](code/01RAD_Ex09.ipynb) | Transformations and weighted least squares | [HW09](HW/01RAD_Ex09_HW.ipynb) Bike sharing demand (team project, due 15 December) |
 | [Ex10](code/01RAD_Ex10.ipynb) | Correlated errors and the choice of a model | |
 | [Ex11](code/01RAD_Ex11.ipynb) | Collinearity | [HW11](HW/01RAD_Ex11_HW.ipynb) Collinearity in practice, statsmodels vs scikit-learn (due 20 December) |
+| [Ex12](code/01RAD_Ex12.ipynb) | Ridge regression, lasso and cross-validation; statsmodels vs scikit-learn | |
 
 ## How to run the notebooks
 
