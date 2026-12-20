@@ -20,6 +20,23 @@ Lectures: doc. Tomas Hobza. Exercises: Jiri Franc.
 - **`lectures/`**
   Lecture slides (PDF).
 
+## Exercises so far
+
+| Exercise | Topic | Homework |
+|---|---|---|
+| [Ex00](code/01RAD_Ex00.ipynb) | Working in Python notebooks | |
+| [Ex01](code/01RAD_Ex01.ipynb) | Simple linear regression | [HW01](HW/01RAD_Ex01_HW.ipynb) Cars braking distance |
+| [Ex02](code/01RAD_Ex02.ipynb) | Inference in simple linear regression | [HW02](HW/01RAD_Ex02_HW.ipynb) Regression to the mean |
+| [Ex03](code/01RAD_Ex03.ipynb) | ANOVA table, $R^2$, prediction and residuals | [HW03](HW/01RAD_Ex03_HW.ipynb) Shortleaf pines |
+| [Ex04](code/01RAD_Ex04.ipynb) | Multiple linear regression through linear algebra | [HW04](HW/01RAD_Ex04_HW.ipynb) House prices (team work, due 1 November) |
+| [Ex05](code/01RAD_Ex05.ipynb) | Dummy variables, properties of the estimates, residuals | (HW04 continues) |
+| [Ex06](code/01RAD_Ex06.ipynb) | $F$-tests, the general linear hypothesis, prediction | |
+| [Ex07](code/01RAD_Ex07.ipynb) | Residuals and graphical diagnostics | |
+| [Ex08](code/01RAD_Ex08.ipynb) | Outliers, influential observations, robust regression | [HW08](HW/01RAD_Ex08_HW.ipynb) Robust regression and least weighted squares (due 29 November) |
+| [Ex09](code/01RAD_Ex09.ipynb) | Transformations and weighted least squares | [HW09](HW/01RAD_Ex09_HW.ipynb) Bike sharing demand (team project, due 15 December) |
+| [Ex10](code/01RAD_Ex10.ipynb) | Correlated errors and the choice of a model | |
+| [Ex11](code/01RAD_Ex11.ipynb) | Collinearity | [HW11](HW/01RAD_Ex11_HW.ipynb) Collinearity in practice, statsmodels vs scikit-learn (due 20 December) |
+
 ## How to run the notebooks
 
 - Open any notebook in Google Colab via the badge at its top, or
